@@ -8,8 +8,7 @@
 * [Algorithm Design Mind Map](https://ibb.co/qjRm89Z)
 
 ***
-
-<h2 align="center"> Development process to build the software solution.<h2>
+<h2 align="center"> Development process to build the software solution.</h2>
 
 * [Implemented Code Mind Map](https://ibb.co/1bZCj3b)
 
