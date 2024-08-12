@@ -5,7 +5,7 @@ I'm studying Advancing Computer Science, and it's been a very fulfilling experie
 ***
 
 **This wiki documents my learning journey in software development, specifically focusing on the following key objective:**
-<h3 align="center">ADVANCING COMPUTER SCIENCE DEGREE OBJECTIVES</h3
+<h3 align="center">ADVANCING COMPUTER SCIENCE DEGREE OBJECTIVE</h3
 
 **Follow a software development process to analyze a problem, and to design, build and test software solutions.**
 
