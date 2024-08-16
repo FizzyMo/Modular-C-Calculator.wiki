@@ -6,7 +6,7 @@ This wiki provides comprehensive documentation of the software development proce
 * [Analyze a Problem](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Development-process-to-analyze-a-problem)
 * [Design a Solution](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Development-process-to-design-a-solution)
 * [Build the Software Solution](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Development-process-to-build-the-software-solution)
-* [Test a Problem](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Development-process-to-test-a-problem)
+* [Test a Solution](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Development-process-to-test-a-problem)
 
 ***
 
@@ -15,4 +15,4 @@ This wiki provides comprehensive documentation of the software development proce
 * **Analyze a Problem:** Techniques for gathering and defining software requirements, ensuring a clear understanding of the problem.
 * **Design a Solution:** Best practices for crafting a scalable and efficient software architecture, including data modeling and interface design.
 * **Build the Software Solution** Guidelines for coding, modular development, and integration using industry-standard tools.
-* **Test a Problem:** Methodologies for testing the software to ensure reliability, functionality, and user satisfaction.
+* **Test a Solution:** Methodologies for testing the software to ensure reliability, functionality, and user satisfaction.
