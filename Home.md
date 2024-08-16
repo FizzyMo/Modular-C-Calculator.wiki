@@ -3,10 +3,11 @@
 This wiki provides comprehensive documentation of the software development process for the **Modular C Calculator** project. The project demonstrates a structured approach to software development, focusing on analyzing problems, designing effective solutions, implementing code, and thoroughly testing the final product. Each section of this wiki offers detailed insights into the methodologies, tools, and practices employed throughout the project.
 ***
 ## Table of Contents
-* [Analyze a Problem](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Development-process-to-analyze-a-problem)
-* [Design a Solution](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Development-process-to-design-a-solution)
-* [Build the Software Solution](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Development-process-to-build-the-software-solution)
-* [Test a Solution](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Development-process-to-test-a-problem)
+* [Analyze a Problem](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Analyze-a-Problem)
+* [Design a Solution](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Design-a-Solution)
+* [Build the Software Solution](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Build-the-Software-Solution)
+* [Test a Solution](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Test-a-Solution)
+* [Diagrams](https://github.com/FizzyMo/Modular-C-Calculator/wiki/Diagrams)
 
 ***
 
