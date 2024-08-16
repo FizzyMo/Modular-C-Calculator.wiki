@@ -1,19 +1,10 @@
-<h2 align="center">Development process to analyze a problem</h2>
+<h2 align="center">Diagrams</h2>
 
-* [Analysis Flowchart](https://ibb.co/YZpzBDD)
+### Contents
 
-***
-<h2 align="center"> Development process to design a solution.</h2>
+* [Analysis Flowchart](https://ibb.co/YZpzBDD) Visualizing the problem analysis process.
 
-* [Algorithm Design Mind Map](https://ibb.co/qjRm89Z)
+* [Algorithm Design Mind Map](https://ibb.co/qjRm89Z) Diagram of the algorithmic design.
 
-***
-<h2 align="center"> Development process to build the software solution.</h2>
-
-* [Implemented Code Mind Map](https://ibb.co/1bZCj3b)
-
-
-
-
-
+* [Implemented Code Mind Map](https://ibb.co/1bZCj3b) Representation of the code structure and module interactions.
 
